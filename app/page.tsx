@@ -22,6 +22,7 @@ const packages = [
     period: "/mês",
     blurb: "Para validar anúncios e começar a receber contactos sem complicar.",
     points: [
+      "Site personalizável incluído",
       "1 campanha Meta Ads",
       "Criativos e textos",
       "Otimização semanal",
@@ -32,8 +33,9 @@ const packages = [
     name: "Crescimento",
     price: "desde 250€",
     period: "/mês",
-    blurb: "Para quem já tem site e quer volume estável de leads ou vendas.",
+    blurb: "Para quem quer volume estável de leads ou vendas.",
     points: [
+      "Site personalizável incluído",
       "Até 3 campanhas",
       "Público + criativos em rotação",
       "Otimização 2×/semana",
@@ -47,8 +49,8 @@ const packages = [
     period: "",
     blurb: "Escala agressiva com orçamento maior e acompanhamento próximo.",
     points: [
+      "Site personalizável incluído",
       "Campanhas ilimitadas no acordo",
-      "Landing pages se preciso",
       "Relatório e ajustes contínuos",
       "Prioridade no WhatsApp",
     ],
@@ -498,8 +500,8 @@ export default function Home() {
                 </h2>
               </div>
               <p className="max-w-sm text-sm text-[var(--muted)]">
-                Exemplos reais: peças de desmontagem, e-commerce, portal
-                automóvel e site de mudanças.
+                Exemplos reais: peças de desmontagem, loja online e site de
+                mudanças.
               </p>
             </div>
 

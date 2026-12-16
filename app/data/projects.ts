@@ -34,17 +34,6 @@ export const projectsData: Project[] = [
     link: "https://loja19domercado.pt",
   },
   {
-    id: 2,
-    title: "ICM Auto - Portal Automóvel",
-    category: "Portal Web",
-    client: "ICM Auto",
-    description:
-      "Stand virtual com motor de busca avançado, filtros em tempo real e sistema de reservas de test-drive.",
-    tags: ["Next.js", "React", "Tailwind CSS", "API REST"],
-    image: "/projects/icmauto.jpg",
-    link: "https://icmauto-mirx.vercel.app",
-  },
-  {
     id: 3,
     title: "Nortecargo - Empresa de Mudanças",
     category: "Portal Web",
@@ -54,16 +43,5 @@ export const projectsData: Project[] = [
     tags: ["Next.js", "React", "Tailwind CSS", "API REST"],
     image: "/projects/nortecargo.jpg",
     link: "https://www.nortecargo.com",
-  },
-  {
-    id: 4,
-    title: "Clínica Demo",
-    category: "Clínica / Saúde",
-    client: "Clínica Demo",
-    description:
-      "Site demo de clínica médica com especialidades, staff, serviços e marcação de consultas — projecto na Vercel.",
-    tags: ["Landing", "UI médica", "Reservas"],
-    image: "/projects/clinica.jpg",
-    link: "https://clinicademo.vercel.app",
   },
 ];
